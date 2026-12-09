@@ -1,6 +1,7 @@
-# Antigravity Resets MCP Server
+# Antigravity Resets — Read-Only Remote MCP Server
 
-[![Antigravity Reset](https://antigravityreset.online/api/badge.svg)](https://antigravityreset.online)
+[![Antigravity Resets](https://antigravityreset.online/api/badge.svg)](https://antigravityreset.online/)
+[![Antigravity Resets MCP Connector](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets/badges/score.svg)](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets)
 
 Read-only verified facts about Google Antigravity global quota resets, dated X announcement history (19 verified events since May 2026, including the Dec 5, 2026 5M WAU global Gemini reset and Dec 1 model consolidation reset), and official limit rules, served by [Antigravity Resets](https://antigravityreset.online/) over the Model Context Protocol (MCP).
 
@@ -8,6 +9,7 @@ Read-only verified facts about Google Antigravity global quota resets, dated X a
 - **Transport:** Streamable HTTP, JSON-RPC 2.0 (`2025-06-18` / `2025-03-26`). `POST` only (`GET` returns HTTP `405`).
 - **Authentication:** None. No API key, no sign-up, no Google account access.
 - **License & Attribution:** Open dataset under CC BY 4.0 — credit [antigravityreset.online](https://antigravityreset.online/).
+- **Verified Registries:** [Official MCP Registry (`online.antigravityreset/antigravity-resets`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=online.antigravityreset) · [Glama Verified Connector](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets)
 - **Discovery & Docs:** [Web Tracker](https://antigravityreset.online/) · [Timeline](https://antigravityreset.online/timeline/) · [Limits & 146h Fixes](https://antigravityreset.online/limits/) · [Developers API & MCP Hub](https://antigravityreset.online/developers/) · [Live SVG Badge](https://antigravityreset.online/api/badge.svg) · [MCP Server Card](https://antigravityreset.online/.well-known/mcp/server-card.json) · [llms.txt](https://antigravityreset.online/llms.txt) · [JSON API](https://antigravityreset.online/api/latest.json)
 
 This repository holds client setup snippets and directory manifests for the hosted remote MCP server. Nothing needs to be installed or run locally.
