@@ -3,7 +3,7 @@
 [![Antigravity Resets](https://antigravityreset.online/api/badge.svg)](https://antigravityreset.online/)
 [![Antigravity Resets MCP Connector](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets/badges/score.svg)](https://glama.ai/mcp/connectors/online.antigravityreset/antigravity-resets)
 
-Read-only verified facts about Google Antigravity global quota resets, dated X announcement history (20 verified events since May 2026, including the Dec 24, 2026 holiday global Gemini reset with unchanged weekly refresh clocks and the Dec 5 5M WAU reset), and official limit rules, served by [Antigravity Resets](https://antigravityreset.online/) over the Model Context Protocol (MCP).
+Read-only verified facts about Google Antigravity global quota resets, dated X announcement history (21 verified events since May 2026, including the Dec 28 year-end Neon & Helium reset and Dec 24 holiday reset with unchanged weekly refresh clocks), and official limit rules, served by [Antigravity Resets](https://antigravityreset.online/) over the Model Context Protocol (MCP).
 
 - **Endpoint:** `https://antigravityreset.online/mcp`
 - **Transport:** Streamable HTTP, JSON-RPC 2.0 (`2025-06-18` / `2025-03-26`). `POST` only (`GET` returns HTTP `405`).
@@ -103,10 +103,11 @@ Embed the live status badge in any GitHub README:
 
 ## Recent Verified Global Resets (Primary X Sources)
 
-Full 20-event verified ledger with interval analytics is maintained daily at [antigravityreset.online/timeline](https://antigravityreset.online/timeline/) (CC BY 4.0):
+Full 21-event verified ledger with interval analytics is maintained daily at [antigravityreset.online/timeline](https://antigravityreset.online/timeline/) (CC BY 4.0):
 
 | Date (UTC) | Announced By | Models | Summary | Source |
 |---|---|---|---|---|
+| `2026-12-28 21:11` | `@_mohansolo` | Gemini, Neon, Helium | Year-end global Gemini quota reset for all Antigravity users (3.9 days after Dec 24), keeping weekly refresh times unchanged for one final 2026 push with Neon and Helium. | [X](https://x.com/_mohansolo/status/2137657618319728735) |
 | `2026-12-24 22:51` | `@_mohansolo` | Gemini | Holiday global Gemini quota reset ending a 19-day gap—plus a reset system upgrade ensuring global resets leave your scheduled weekly refresh time unchanged. | [X](https://x.com/_mohansolo/status/2136233307503525904) |
 | `2026-12-05 22:05` | `@_mohansolo` | Gemini | Global Gemini quota reset for everyone celebrating Google Antigravity reaching 5 million weekly active users. | [X](https://x.com/_mohansolo/status/2129336314948681895) |
 | `2026-12-01 06:19` | `@_mohansolo` | Gemini | Global Gemini quota reset for all Antigravity users alongside retiring Gemini 3.8 Flash and Argon to consolidate capacity around Gemini 4 Neon. | [X](https://x.com/_mohansolo/status/2127648858826223888) |
